@@ -468,6 +468,14 @@ button{
     color: white;
 }
 
+.cart h2{
+  color: black;
+}
+
+.cart span, p{
+  color: black;
+}
+
 @media (min-width: 1000px) {
   ol.sections-name>li::before {
     border-bottom-left-radius: 5px;
